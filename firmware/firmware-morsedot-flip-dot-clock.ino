@@ -459,7 +459,7 @@ const int INT_FLT = PIN_PD3;   // TPS259631 fault output (INT1, active LOW)
  *
  * PD5 is OC0B, a Timer0 PWM output, which is what Breathe() and the per-mode ceilings
  * below need. Series resistor 1k from 3.3 V, so full duty is about 1.5 mA. */
-const int LED_PIN = PIN_PD5;
+const int LED_PIN = PIN_PD6;
 
 /* Per-mode PWM ceiling, applied by MaxBrightness() in SetLedMode(). The 3.3 V rail
  * comes from a linear regulator fed off 12 V, so every mA on it costs 12 mW at the
